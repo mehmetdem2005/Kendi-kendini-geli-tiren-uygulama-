@@ -1,0 +1,1 @@
+# Kendi-kendini-geli-tiren-uygulama-
